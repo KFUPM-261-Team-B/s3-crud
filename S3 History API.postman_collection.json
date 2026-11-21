@@ -1,0 +1,994 @@
+{
+  "info": {
+    "_postman_id": "68721153-96b2-44c9-bf10-51e989f26e18",
+    "name": "S3 History API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "59720858",
+    "_collection_link": "https://go.postman.co/collection/59720858-68721153-96b2-44c9-bf10-51e989f26e18?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "List history — 200",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 — Empty history list",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "1578d8f80f2811925090bff9f3fffd8c;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:40:21 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "2"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "[]"
+        },
+        {
+          "name": "200 — History list through gateway",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "5f68f1bf10a81a2bcb9e2fcdb82c4910;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:26:35 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "2"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "[]"
+        }
+      ]
+    },
+    {
+      "name": "Save result — 201",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"prompt\": \"Postman S3 test\",\r\n  \"title\": \"Postman sample\",\r\n  \"text\": \"Sample result for API documentation\",\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/history",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "201 — Result saved",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"prompt\": \"Postman S3 test\",\r\n  \"title\": \"Postman sample\",\r\n  \"text\": \"Sample result for API documentation\",\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "eb5295054eb37ee773f59fe63f81a61f;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:44:19 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "77"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"QKs8NwzisBKhIMkv9nIe\",\n  \"created_at\": \"2026-11-20T21:44:18.898870+00:00\"\n}"
+        },
+        {
+          "name": "201 — Result saved through gateway",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"prompt\": \"Postman S3 test\",\r\n  \"title\": \"Postman sample\",\r\n  \"text\": \"Sample result for API documentation\",\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "7bd6c684b42c6e668d013c04ae96e3bb;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:27:42 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "77"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"66JdbE0JEy9UeFED7AiM\",\n  \"created_at\": \"2026-11-21T12:27:42.543178+00:00\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get history item — 200",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history/{{item_id}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history",
+            "{{item_id}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 — Saved item details",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "c21f2a44490add6dcce9490bd5a72299;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:47:32 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "174"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"QKs8NwzisBKhIMkv9nIe\",\n  \"title\": \"Postman sample\",\n  \"prompt\": \"Postman S3 test\",\n  \"text\": \"Sample result for API documentation\",\n  \"created_at\": \"2026-11-20T21:44:18.898870+00:00\"\n}"
+        },
+        {
+          "name": "200 — Item details through gateway",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "5f6900aebb15940009a2ce503e2f2220;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:28:45 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "174"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"66JdbE0JEy9UeFED7AiM\",\n  \"title\": \"Postman sample\",\n  \"prompt\": \"Postman S3 test\",\n  \"text\": \"Sample result for API documentation\",\n  \"created_at\": \"2026-11-21T12:27:42.543178+00:00\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get saved image — 200",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history/{{item_id}}/image",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history",
+            "{{item_id}}",
+            "image"
+          ]
+        },
+        "description": "Returns the saved image as binary data.  \nVerified 200 OK with Content-Type: image/png.  \nPostman could not save an example for this media response."
+      },
+      "response": []
+    },
+    {
+      "name": "Rename history item — 200",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Renamed Postman sample\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/history/{{item_id}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history",
+            "{{item_id}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 — Item renamed",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Renamed Postman sample\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "6843d803a2426c2f417d9b21a9622c69;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:55:08 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "182"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"QKs8NwzisBKhIMkv9nIe\",\n  \"title\": \"Renamed Postman sample\",\n  \"prompt\": \"Postman S3 test\",\n  \"text\": \"Sample result for API documentation\",\n  \"created_at\": \"2026-11-20T21:44:18.898870+00:00\"\n}"
+        },
+        {
+          "name": "200 — Item renamed through gateway",
+          "originalRequest": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Renamed gateway sample\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "b95dc32b82d1f2e279cb5e52aebcac85;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:32:53 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "182"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": \"66JdbE0JEy9UeFED7AiM\",\n  \"title\": \"Renamed gateway sample\",\n  \"prompt\": \"Postman S3 test\",\n  \"text\": \"Sample result for API documentation\",\n  \"created_at\": \"2026-11-21T12:27:42.543178+00:00\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Save result — 400 missing prompt",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/history",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "400 — Missing prompt",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "b2ec0ca6b96b1c303be7e8497f9bfed1;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:56:59 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "53"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": \"Check the required fields and image type.\"\n}"
+        },
+        {
+          "name": "400 — Missing prompt through gateway",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"image_mime\": \"image/png\",\r\n  \"image_base64\": \"iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRk8AAAAASUVORK5CYII=\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/history",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "d9864401e5490ccbcfc6d35f5f70483a;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:34:01 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "53"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": \"Check the required fields and image type.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get history item — 404 unknown ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history/does-not-exist",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history",
+            "does-not-exist"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "404 — Unknown history ID",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/does-not-exist",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "does-not-exist"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "f78e879c20c29742369467254c65e599;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:58:21 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "35"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": \"History item not found.\"\n}"
+        },
+        {
+          "name": "404 — Unknown ID through gateway",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/does-not-exist",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "does-not-exist"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "77d421d7489939257c4a0ea5e63b3168;o=1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:34:51 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Content-Length",
+              "value": "35"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"error\": \"History item not found.\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete history item — 204",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/history/{{item_id}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "history",
+            "{{item_id}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "204 — Item deleted",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "text",
+          "header": [
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "fbe85c651e0f5c19b84a12c9bd0d237f;o=1"
+            },
+            {
+              "key": "date",
+              "value": "Fri, 20 Nov 2026 21:59:39 GMT"
+            },
+            {
+              "key": "content-type",
+              "value": "text/html"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": ""
+        },
+        {
+          "name": "204 — Item deleted through gateway",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/history/{{item_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "history",
+                "{{item_id}}"
+              ]
+            }
+          },
+          "status": "No Content",
+          "code": 204,
+          "_postman_previewlanguage": "text",
+          "header": [
+            {
+              "key": "vary",
+              "value": "Origin"
+            },
+            {
+              "key": "x-cloud-trace-context",
+              "value": "cfcb597cf1d28dc8fe78069b651718d9;o=1"
+            },
+            {
+              "key": "content-type",
+              "value": "text/html"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            },
+            {
+              "key": "date",
+              "value": "Sat, 21 Nov 2026 12:35:48 GMT"
+            },
+            {
+              "key": "server",
+              "value": "Google Frontend"
+            },
+            {
+              "key": "Alt-Svc",
+              "value": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000"
+            }
+          ],
+          "cookie": [],
+          "body": ""
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": ""
+    },
+    {
+      "key": "item_id",
+      "value": ""
+    }
+  ]
+}
