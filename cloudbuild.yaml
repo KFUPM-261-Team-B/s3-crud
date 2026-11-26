@@ -1,0 +1,14 @@
+substitutions:
+  _SERVICE: s3-crud
+  _IMAGE: us-central1-docker.pkg.dev/kfupm-261-team-b/team-b-images/${_SERVICE}:${SHORT_SHA}
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-t", "${_IMAGE}", "."]
+  - name: gcr.io/cloud-builders/docker
+    args: ["push", "${_IMAGE}"]
+  - name: gcr.io/google.com/cloudsdktool/cloud-sdk
+    entrypoint: gcloud
+    args: ["run", "deploy", "${_SERVICE}", "--image", "${_IMAGE}", "--region", "us-central1"]
+options:
+  logging: CLOUD_LOGGING_ONLY
+  dynamicSubstitutions: true
